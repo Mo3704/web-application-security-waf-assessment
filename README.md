@@ -91,6 +91,4 @@ This project was conducted in an isolated, local academic lab
 environment for educational purposes. The techniques demonstrated should
 only be used on systems you own or have explicit permission to test.
 
-## Author
 
-**Mohamed Ergawy**
